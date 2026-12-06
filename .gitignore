@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.db #wildcard database files bc of *
+.env #file for secrets that should be not published to Git
+logs/ #log files directory down the line
